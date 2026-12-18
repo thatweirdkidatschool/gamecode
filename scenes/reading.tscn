@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dksr8lt3y1b33"]
+
+[ext_resource type="Script" uid="uid://b540htvlit6fu" path="res://scripts/reading.gd" id="1_m1qfr"]
+
+[node name="Node2D" type="Node2D" unique_id=536179550]
+script = ExtResource("1_m1qfr")
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=395303854]
+offset_right = 1149.0
+offset_bottom = 647.0
+text = "I would like to inform you that this is a demo of the combat system and some aspects are subject to change!
+Like this tutorial!
+
+You deal damage by casting spells drawn from the energy of whatever spirit you've made a contract with,
+
+your K, L, ; and ' buttons will allow you to \"chant\" a spell and pressing enter will unleash that spell upon the enemy!
+
+You can chain attacks by casting another spell during the recovery period fo another spellto form a combo, however, some spells cant be 
+cancled in or out of other spells.
+
+Certain spells require mana, which is seen in the bar at the bottom left corner of the screen, mana is gained from hitting an enemy
+
+a list of chants you can perform:
+ > enter
+k > enter
+L > enter
+; > enter
+l, ; > enter
+l, ;, ', > enter (req 50% meter)
+(\"> enter\" means the spell has been cast)"
+editable = false
+
+[node name="Button" type="Button" parent="." unique_id=939008057]
+offset_left = 977.0
+offset_top = 3.0
+offset_right = 1034.0
+offset_bottom = 34.0
+scale = Vector2(3, 3)
+text = "back"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

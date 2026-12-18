@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://lr4xhrhsyfwp"]
+
+[ext_resource type="Script" uid="uid://4yrbot8ietw" path="res://scripts/player/firespells/firebolt.gd" id="1_lxl2r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bt5x3"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_lxl2r"]
+
+[node name="firebolt" type="CharacterBody2D" unique_id=1239987446]
+script = ExtResource("1_lxl2r")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=1728663233 groups=["lv1", "playerhitbox"]]
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=712839378]
+scale = Vector2(2, 3)
+shape = SubResource("RectangleShape2D_bt5x3")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=712371957]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=472667748]
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_bt5x3")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Area2D/CollisionShape2D" unique_id=1744523716]
+scale = Vector2(15, 15)
+mesh = SubResource("CapsuleMesh_lxl2r")
+
+[node name="Timer" type="Timer" parent="." unique_id=1371841017]
+process_callback = 0
+wait_time = 2.0
+autostart = true
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

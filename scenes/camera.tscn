@@ -1,0 +1,249 @@
+[gd_scene format=3 uid="uid://dcikjsadialu0"]
+
+[ext_resource type="Script" uid="uid://cu581no2aobk3" path="res://scripts/camera.gd" id="1_cvpoc"]
+
+[sub_resource type="Animation" id="Animation_cvpoc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/MeshInstance2D:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 4.75)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D/MeshInstance2D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.375, 34.250004)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("cinematic_frame:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+
+[sub_resource type="Animation" id="Animation_gtx3x"]
+resource_name = "cenamtic"
+length = 0.08333500434625893
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("cinematic_frame:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083335005),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1.5, 1.5), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_kod1s"]
+resource_name = "comboadd"
+length = 0.10000167188216
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.2617994, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/MeshInstance2D:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 4.75)]
+}
+
+[sub_resource type="Animation" id="Animation_tmlye"]
+resource_name = "combofinish"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083333336, 0.16666834),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.5, 1.5), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D/MeshInstance2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(151.25, 4.75), Vector2(1e-05, 4.75)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/MeshInstance2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.375, 34.250004), Vector2(76.03381, 34.250004)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tmlye"]
+_data = {
+&"RESET": SubResource("Animation_cvpoc"),
+&"cenamtic": SubResource("Animation_gtx3x"),
+&"comboadd": SubResource("Animation_kod1s"),
+&"combofinish": SubResource("Animation_tmlye")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+font_size = 64
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_g4v7s"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yf5fn"]
+
+[node name="Node2D" type="Node2D" unique_id=1345453175 groups=["playercamera"]]
+script = ExtResource("1_cvpoc")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1799393594]
+libraries/ = SubResource("AnimationLibrary_tmlye")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1483311350]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=815438005]
+position = Vector2(470, -268)
+
+[node name="Label" type="Label" parent="Node2D" unique_id=607175943]
+anchors_preset = -1
+anchor_left = -13.075
+anchor_top = 7.375
+anchor_right = -13.075
+anchor_bottom = 7.375
+offset_left = -76.0
+offset_top = -45.0
+offset_right = 70.0
+offset_bottom = 43.0
+size_flags_horizontal = 4
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D" unique_id=1901497573]
+position = Vector2(0.375, 34.250004)
+scale = Vector2(1e-05, 4.75)
+mesh = SubResource("CapsuleMesh_g4v7s")
+
+[node name="Node2D2" type="Node2D" parent="." unique_id=877973520]
+
+[node name="ProgressBar" type="ProgressBar" parent="Node2D2" unique_id=1235836209]
+offset_left = -534.0
+offset_top = 260.0
+offset_right = -126.0
+offset_bottom = 287.0
+show_percentage = false
+
+[node name="cinematic_frame" type="Node2D" parent="." unique_id=696289158]
+scale = Vector2(2, 2)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="cinematic_frame" unique_id=1637707624]
+position = Vector2(-411.56323, -307.0342)
+rotation = -0.43633232
+scale = Vector2(447.36035, 166.97578)
+mesh = SubResource("BoxMesh_yf5fn")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="cinematic_frame" unique_id=400683879]
+position = Vector2(406.80786, 303.22986)
+rotation = -0.43633232
+scale = Vector2(482.38147, 177.89043)
+mesh = SubResource("BoxMesh_yf5fn")
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

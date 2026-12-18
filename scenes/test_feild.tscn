@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dqvpis7amarix"]
+
+[ext_resource type="PackedScene" uid="uid://clrsjyr738tix" path="res://scenes/player.tscn" id="1_0rwa8"]
+[ext_resource type="Script" uid="uid://dmqvqsyf4okne" path="res://scripts/player/test_feild.gd" id="1_bymcp"]
+[ext_resource type="PackedScene" uid="uid://bn01ak352ipot" path="res://scenes/enemy.tscn" id="2_bjcwx"]
+[ext_resource type="PackedScene" uid="uid://cowurha3e07jt" path="res://scenes/pause.tscn" id="2_srv0u"]
+[ext_resource type="PackedScene" uid="uid://dcikjsadialu0" path="res://scenes/camera.tscn" id="3_ep8pj"]
+
+[node name="test feild" type="Node2D" unique_id=1583472701]
+script = ExtResource("1_bymcp")
+
+[node name="player" parent="." unique_id=1628016106 instance=ExtResource("1_0rwa8")]
+position = Vector2(386, 286)
+
+[node name="Node2D" parent="." unique_id=1345453175 instance=ExtResource("3_ep8pj")]
+position = Vector2(386, 286)
+
+[node name="pause" parent="Node2D" unique_id=1661525586 instance=ExtResource("2_srv0u")]
+offset_left = -92.0
+offset_top = -96.0
+offset_right = -92.0
+offset_bottom = -96.0
+scale = Vector2(3, 3)
+
+[node name="enemy2" parent="." unique_id=1074140890 instance=ExtResource("2_bjcwx")]
+position = Vector2(645, 307)

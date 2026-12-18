@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://c7jllbwj152ki"]
+
+[ext_resource type="Script" uid="uid://i4ih527v3ksy" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+
+[node name="Node2D" type="Node2D" unique_id=664094856]
+script = ExtResource("1_l6cm7")
+
+[node name="play" type="Button" parent="." unique_id=960427551]
+offset_left = -123.5
+offset_top = -29.0
+offset_bottom = 2.0
+scale = Vector2(2, 2)
+text = "start"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=304036783]
+
+[node name="quit" type="Button" parent="." unique_id=1174795165]
+offset_left = -123.5
+offset_top = 141.0
+offset_bottom = 172.0
+scale = Vector2(2, 2)
+text = "quit"
+
+[node name="howtoplay" type="Button" parent="." unique_id=406985540]
+offset_left = -123.5
+offset_top = 45.0
+offset_bottom = 75.0
+scale = Vector2(2, 2)
+text = "how to play"
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=2140362987]
+offset_left = -137.5
+offset_top = -278.0
+offset_right = -82.5
+offset_bottom = -243.0
+scale = Vector2(5, 5)
+text = "demo"
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="howtoplay" to="." method="_on_howtoplay_pressed"]
